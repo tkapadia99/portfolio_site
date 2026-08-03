@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tyler Kapadia — Software Developer &amp; Data Engineer</title>
+  <meta name="description" content="Portfolio of Tyler Kapadia, a software developer and data engineer based in Dallas, TX." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__name" href="#home">Tyler Kapadia</a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav class="nav-list" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#interests">Interests</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero__inner">
+        <!-- TODO(image): add professional headshot at assets/images/headshot.jpg (square, 400x400px min),
+             then set --hero-portrait-img: url('assets/images/headshot.jpg'); on .hero__portrait in styles.css -->
+        <div class="hero__portrait" aria-hidden="true"></div>
+
+        <div>
+          <h1 class="hero__name">Tyler Kapadia</h1>
+          <p class="hero__title">Software Developer &amp; Data Engineer</p>
+          <p class="hero__location">Dallas, TX</p>
+          <p class="hero__lede">
+            I build full-stack applications and data pipelines, with recent focus on
+            large-scale data engineering at Capital One.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="resume/Tyler-Kapadia-Resume.pdf" download>Download Resume</a>
+            <a class="btn btn--secondary" href="#contact">Contact Me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section__title">About</h2>
+        <p class="about__body">
+          I'm a software developer and data engineer based in Dallas, TX, currently
+          building data pipelines at Capital One. My background spans full-stack
+          application development and cloud data engineering &mdash; I got my start
+          writing UI code at American Airlines before moving into PySpark and
+          Snowflake pipeline work. I studied Electrical &amp; Computer Engineering
+          at UT Austin.
+        </p>
+        <!-- TODO(tyler): expand this bio with more personal voice once finalized -->
+      </div>
+    </section>
+
+    <section class="section section--alt" id="experience">
+      <div class="container">
+        <h2 class="section__title">Experience</h2>
+        <div class="card-list">
+          <article class="experience-card">
+            <div class="experience-card__header">
+              <h3>Senior Data Engineer</h3>
+              <span class="experience-card__dates">2025 &mdash; Present</span>
+            </div>
+            <p class="experience-card__meta">Capital One &middot; Plano, TX</p>
+            <ul>
+              <li>Enhanced large-scale PySpark data pipelines on Amazon EMR, utilizing Snowflake to power email marketing campaigns across Auto Navigator, banking, and card customers.</li>
+              <li>Led the integration of My Garage customer data into core marketing datasets, enabling new email campaigns projected to drive $3M+ in incremental auto loan revenue.</li>
+              <li>Partnered closely with Marketing Business stakeholders to translate evolving campaign requirements into scalable data models, improving customer targeting, data accuracy, and campaign effectiveness.</li>
+            </ul>
+          </article>
+
+          <article class="experience-card">
+            <div class="experience-card__header">
+              <h3>Software Developer</h3>
+              <span class="experience-card__dates">2022 &mdash; 2025</span>
+            </div>
+            <p class="experience-card__meta">American Airlines &middot; Fort Worth, TX</p>
+            <ul>
+              <li>Led a successful full stack rewrite of Squad360 (a taxonomy app), achieving a 90% reduction in deployment time using CI/CD.</li>
+              <li>Developed the UI for WhereWeFly, a new map feature on our internal employee travel tool with over 100k users.</li>
+              <li>Collaborated with AA and Microsoft engineers on a proof of concept for the Pilot ECS app, which was demoed to the Pilot Union.</li>
+              <li>Spearheaded the upgrade of the Pilot Trip Trade System UI from Angular 3 to Angular 15.</li>
+              <li>Optimized application image sizes utilizing multi stage docker builds, leading to a 75% size reduction in the UI build size.</li>
+              <li>Recognized for leadership and ability to influence executives and was promoted in less than a year with the company.</li>
+            </ul>
+          </article>
+
+          <article class="experience-card">
+            <div class="experience-card__header">
+              <h3>Technology Summer Analyst</h3>
+              <span class="experience-card__dates">2021</span>
+            </div>
+            <p class="experience-card__meta">Accenture &middot; Dallas, TX</p>
+            <ul>
+              <li>Collaborated with senior team members to implement SAFe PI and feature improvements within global teams.</li>
+              <li>Developed status and productivity improvement dashboards in Power BI which helped surface 900 effort hours in savings.</li>
+              <li>Produced C-suite focused presentations and visuals for both Accenture and client teams.</li>
+              <li>Transformed key parts of the global automation team by greatly increasing transparency through data analysis.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <h2 class="section__title">Personal Projects</h2>
+        <div class="card-list">
+          <article class="project-card">
+            <div class="experience-card__header">
+              <h3>Sourdough Starter Monitoring Project</h3>
+              <span class="project-card__dates">2025</span>
+            </div>
+            <p>
+              A mobile-focused monitoring system for tracking the rise and fall of a sourdough
+              starter, with a FastAPI backend serving real-time IoT sensor data. Uses a modular
+              IoT architecture on Raspberry Pi hardware, separating data collection, persistence
+              (SQLite), and API layers for scalability, with cloud and serverless components for
+              deployment.
+            </p>
+            <ul class="tag-list">
+              <li>FastAPI</li>
+              <li>Raspberry Pi</li>
+              <li>SQLite</li>
+              <li>Serverless</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <h2 class="section__title">Skills</h2>
+        <div class="skills-grid">
+          <div class="skills-group">
+            <h3>Languages &amp; Frameworks</h3>
+            <ul class="tag-list">
+              <li>Python</li>
+              <li>TypeScript / JavaScript</li>
+              <li>Java / Spring Boot</li>
+              <li>Angular</li>
+              <li>React</li>
+              <li>C++</li>
+            </ul>
+          </div>
+
+          <div class="skills-group">
+            <h3>Data &amp; Cloud</h3>
+            <ul class="tag-list">
+              <li>PostgreSQL</li>
+              <li>Docker</li>
+              <li>GitHub Actions</li>
+              <li>Azure Data Factory</li>
+              <li>REST APIs</li>
+              <li>Tableau</li>
+              <li>Power BI</li>
+            </ul>
+          </div>
+
+          <div class="skills-group">
+            <h3>Certifications</h3>
+            <ul class="tag-list">
+              <li>AWS Certified Solutions Architect &ndash; Associate</li>
+              <li>AZ-900: Azure Fundamentals</li>
+              <li>DP-900: Azure Data Fundamentals</li>
+            </ul>
+          </div>
+
+          <div class="skills-group">
+            <h3>Education</h3>
+            <p>B.S. Electrical &amp; Computer Engineering &mdash; The University of Texas at Austin, May 2022</p>
+          </div>
+
+          <div class="skills-group">
+            <h3>Leadership</h3>
+            <p>UT Student Engineering Council, Senior Advisory Board (2018&ndash;2022)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="interests">
+      <div class="container">
+        <h2 class="section__title">Interests</h2>
+        <!-- TODO(tyler): Replace this placeholder with real interests/hobbies content. -->
+        <p class="placeholder-note">More about me coming soon.</p>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="resume">
+      <div class="container">
+        <h2 class="section__title">Resume</h2>
+        <div class="resume__card">
+          <p class="resume__meta">Tyler-Kapadia-Resume.pdf</p>
+          <a class="btn btn--primary" href="resume/Tyler-Kapadia-Resume.pdf" download>Download Resume</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container site-footer__inner">
+      <p>&copy; <span data-current-year>2026</span> Tyler Kapadia</p>
+      <p>
+        <a href="mailto:tyler@fastram.com">tyler@fastram.com</a> &middot; Dallas, TX
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
