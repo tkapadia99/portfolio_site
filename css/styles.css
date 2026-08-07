@@ -481,16 +481,48 @@ img {
 }
 
 /* ==========================================================================
-   Interests placeholder
+   Interests
    ========================================================================== */
 
-.placeholder-note {
-  font-size: var(--fs-sm);
-  color: var(--color-text-faint);
-  font-style: italic;
-  border: 1px dashed var(--color-border);
+.interest-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-5);
+}
+
+.interest-tile {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.interest-tile__image {
+  aspect-ratio: 4 / 3;
+  background-color: var(--color-bg-alt);
+  background-size: cover;
+  background-position: center;
+}
+
+.interest-tile__body {
   padding: var(--space-5);
+}
+
+.interest-tile__body h3 {
+  font-size: var(--fs-md);
+  font-weight: var(--fw-bold);
+}
+
+.interest-tile__body p {
+  margin-top: var(--space-2);
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+}
+
+@media (min-width: 640px) {
+  .interest-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 /* ==========================================================================
@@ -515,6 +547,48 @@ img {
 }
 
 /* ==========================================================================
+   Contact section
+   ========================================================================== */
+
+.contact-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-5);
+}
+
+.contact-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+.contact-list__item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.contact-list__label {
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-bold);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-text-faint);
+}
+
+.contact-list__item a,
+.contact-list__item span:not(.contact-list__label) {
+  font-size: var(--fs-sm);
+}
+
+@media (min-width: 640px) {
+  .contact-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ==========================================================================
    Footer
    ========================================================================== */
 
@@ -523,21 +597,7 @@ img {
 }
 
 .site-footer__inner {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-2);
+  text-align: center;
   font-size: var(--fs-sm);
   color: var(--color-text-muted);
-}
-
-.site-footer a {
-  color: var(--color-text);
-  font-weight: var(--fw-medium);
-}
-
-@media (min-width: 640px) {
-  .site-footer__inner {
-    flex-direction: row;
-    justify-content: space-between;
-  }
 }
